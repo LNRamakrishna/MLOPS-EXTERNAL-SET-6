@@ -119,7 +119,7 @@ Predictions are returned in cubic metres. No Swagger UI is needed for the demons
 
 ## 7. CSV prediction CLI
 
-Prepare an input CSV containing the eight input columns. `record_id` is optional; if omitted, the script creates IDs. Run:
+An input CSV containing the eight input columns. `record_id` is optional; if omitted, the script creates IDs. Run:
 
 ```bash
 python -m src.predict --input input.csv --output predictions.csv
@@ -136,18 +136,3 @@ python -m pytest -q
 ```
 
 On every push and pull request, `.github/workflows/ci.yml` installs dependencies, runs the Prefect flow (including dataset generation, feature-store creation, training, MLflow registration and evaluation), exports and verifies MLflow run/registry evidence, runs automated tests, starts the API in registered-model-only mode, sends two valid and one invalid API request, and uploads actual execution outputs as a GitHub Actions artifact.
-
-To submit:
-1. Create a **public** GitHub repository (unless your faculty requests private access).
-2. Upload the contents of this project folder, not the ZIP file itself.
-3. Commit and push all changes.
-4. Open the repository's **Actions** tab and confirm the workflow succeeds.
-5. Include the repository URL in your submission. If private, add your faculty as a collaborator.
-
-## 9. Evidence and reproducibility
-
-See `evidence/README.md` for the exact evidence to collect. Only attach screenshots/output captured from actual successful runs. GitHub Actions results are visible in the repository Actions tab; local MLflow and Prefect results can be reproduced using the commands above.
-
-## Important note
-
-The source code and configuration are provided for the required integrations. MLflow tracking/model registration, Prefect orchestration and GitHub Actions are only proven after executing them in an environment with dependencies installed and recording the real run results. Do not describe an integration as successfully executed until its run has completed.
