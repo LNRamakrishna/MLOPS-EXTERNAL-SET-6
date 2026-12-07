@@ -1,0 +1,3 @@
+record_id,field_area,soil_moisture,forecast_temperature,forecast_rainfall,wind_speed,crop_stage,irrigation_efficiency,sandy_soil
+EXT_001,2.5,25,32,8,12,3,80,0
+EXT_002,4.0,18,39,2,22,4,70,1

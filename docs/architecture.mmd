@@ -1,0 +1,20 @@
+flowchart TD
+    A[Generate synthetic V1 and V2 datasets] --> B[Versioned CSV data]
+    B --> C[Deterministic feature engineering]
+    C --> D[Reusable feature store]
+    D --> E[60 percent training data]
+    D --> F[20 percent validation data]
+    D --> G[20 percent locked test data]
+    E --> H[Train Ridge, Random Forest, Gradient Boosting]
+    F --> I[Compare feature sets and tune candidates]
+    H --> I
+    I --> J[Select using validation RMSE only]
+    J --> K[MLflow tracking and model registry]
+    J --> L[Evaluate locked V1, V2 and pooled tests]
+    K --> M[Versioned final model bundle]
+    L --> M
+    M --> N[FastAPI and CSV prediction CLI]
+    O[Prefect orchestration] -. automates .-> A
+    O -. automates .-> D
+    O -. automates .-> H
+    P[GitHub Actions CI] -. tests and trains .-> O

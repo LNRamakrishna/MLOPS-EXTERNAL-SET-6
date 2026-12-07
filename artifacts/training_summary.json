@@ -1,0 +1,21 @@
+{
+  "selected_dataset": "POOLED",
+  "feature_set": "extended",
+  "algorithm": "GradientBoosting",
+  "parameters": {
+    "learning_rate": 0.05,
+    "max_iter": 160
+  },
+  "validation_rmse": 23.663497501859975,
+  "registered_model_name": "MLflow not installed",
+  "registered_model_version": "not registered",
+  "locked_test": {
+    "rmse": 21.303563012377307,
+    "mae": 16.62268974065315,
+    "r2": 0.9616577014999054
+  },
+  "feature_store": "data/feature_store.csv",
+  "model_file": "artifacts/irrigation_model.joblib",
+  "model_version": "1.0.0",
+  "model_sha256": "20550cf7c54e462d138f2f8cc5f8c5b72df971950823b787764f704461b369ce"
+}
